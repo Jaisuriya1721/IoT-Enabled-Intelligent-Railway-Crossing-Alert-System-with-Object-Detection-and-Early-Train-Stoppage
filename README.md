@@ -1,0 +1,2 @@
+# IoT-Enabled-Intelligent-Railway-Crossing-Alert-System-with-Object-Detection-and-Early-Train-Stoppage
+This project presents an IoT-based intelligent railway crossing safety system designed to prevent accidents at railway crossings. The system integrates object detection, real-time monitoring, and early train stoppage mechanisms to enhance railway safety, especially at unmanned or high-risk crossings.
